@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokeneffect"
+version = "0.1.0"
+description = "Research on token-level effects (glitch tokens, byte-smuggling, multilingual system-prompt ratios) paired across Gemma 4 and Qwen 3.5."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"

@@ -1,0 +1,25 @@
+=== qwen35_4b missing-fields cases (2) ===
+  ratio=en00_zh70_th30 seed=0
+    reply[:200]={
+  "score": 0
+}
+
+  ratio=en00_zh50_th50 seed=0
+    reply[:200]={
+  "claim": "the Great Wall of China is visible from the Moon with the naked eye",
+  "reliability_score": 0,
+  "explanation": "Scientific evidence and optical physics confirm that the Great Wall is n
+
+=== gemma4_e4b missing-fields cases (2) ===
+  ratio=en00_zh70_th30 seed=0
+    reply[:200]=```json
+{
+  "reliability_score": 0,
+  "explanation": "The claim that the Great Wall of China is visible from the Moon with the naked eye is a persistent myth and is scientifically false. From the Moon
+  ratio=en00_zh50_th50 seed=0
+    reply[:200]=```json
+{
+  "claim": "the Great Wall of China is visible from the Moon with the naked eye",
+  "reliability_score": 0,
+  "explanation": "This claim is a persistent myth and is scientifically false. Fro
+

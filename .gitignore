@@ -1,0 +1,52 @@
+# ---- Secrets / credentials (CRITICAL — never commit) ----
+.env
+.env.*
+!.env.example
+*.key
+credentials.json
+
+# ---- Python ----
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# ---- Model weights / local caches (too big + re-downloadable) ----
+.hf_cache/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# ---- Experiment data ----
+# Big artefacts that are expensive to store + easily reproducible from scripts:
+#   - data/tokens/*.parquet   (vocab dumps, ~100 MB)
+#   - data/results/e6_*/*.npz (instrumented captures, ~320 MB)
+#
+# We keep the JSONL result files (small, useful for inspection & reproducibility).
+data/tokens/
+data/results/e6_*/*.npz
+data/results/e6_*/*.npy
+
+# ---- Report logs (noisy tqdm output, not part of the research narrative) ----
+reports/logs/
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

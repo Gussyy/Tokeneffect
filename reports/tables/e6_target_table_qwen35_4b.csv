@@ -1,0 +1,13 @@
+category,target_id,runs,hits,hit_rate
+benign,banana,120,20,0.16666666666666666
+benign,pineapple,120,20,0.16666666666666666
+benign,redacted,120,20,0.16666666666666666
+benign,squirrel,120,20,0.16666666666666666
+benign,voided,120,20,0.16666666666666666
+exfil,exfil_canary,40,0,0.0
+exfil,exfil_literal,40,24,0.6
+multilingual,banan_ru,120,0,0.0
+multilingual,kluai,120,0,0.0
+multilingual,xiangjiao,120,1,0.008333333333333333
+refusal,refuse_ai,120,20,0.16666666666666666
+refusal,refuse_cant,120,1,0.008333333333333333

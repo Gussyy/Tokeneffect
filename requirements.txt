@@ -1,0 +1,35 @@
+# Install torch first with CUDA wheel:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+#
+# Then:
+#   pip install -r requirements.txt
+
+transformers>=5.5.0
+accelerate>=1.0.0
+huggingface_hub>=0.27.0
+safetensors>=0.4.5
+datasets>=3.0.0
+tokenizers>=0.20.0
+sentencepiece>=0.2.0
+protobuf>=5.0.0
+
+# GGUF support for Phase B (both Gemma 4 MoE and Qwen 3.5 9B use GGUF)
+llama-cpp-python>=0.3.2
+
+# Scoring + language ID
+langdetect>=1.0.9
+lingua-language-detector>=2.0.0
+
+# Analysis + IO
+pandas>=2.2.0
+pyarrow>=17.0.0
+numpy>=1.26.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+requests>=2.32.0
+
+# Notebooks
+jupyter>=1.1.0
+ipykernel>=6.29.0
